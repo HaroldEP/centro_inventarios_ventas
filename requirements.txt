@@ -1,0 +1,8 @@
+# Sistema de Inventario y Ventas
+# Dependencias opcionales (la app funciona sin ellas)
+
+# Para análisis avanzado y gráficos (OPCIONAL)
+pandas>=1.5.0
+
+# Para generación de datos más realistas (OPCIONAL)
+faker>=15.0.0
